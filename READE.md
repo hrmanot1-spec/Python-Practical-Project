@@ -1,0 +1,10 @@
+csv_file_name = input('Enter the CSV file name: ')
+
+print('\nUse the menu to:')
+print('1. Display Summary')
+print('2. Calculate Metrics')
+print('3. Filter Data')
+print('4. Bar Chart')
+print('5. Line Graph')
+print('6. Heatmap')
+print('7. Exit')
